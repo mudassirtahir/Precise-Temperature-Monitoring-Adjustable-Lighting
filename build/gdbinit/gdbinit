@@ -1,0 +1,2 @@
+source /home/fwteam/esp-matter/Work_Cielo/Intelligent_Living/build/gdbinit/symbols
+source /home/fwteam/esp-matter/Work_Cielo/Intelligent_Living/build/gdbinit/connect

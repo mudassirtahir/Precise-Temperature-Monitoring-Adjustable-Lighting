@@ -1,5 +1,0 @@
-IDF_VERSION: 5.4.1; idf version number: 5.4.1
-Sequence of SDKCONFIG files: sdkconfig.defaults
-warning: default on the choice symbol SEC_CERT_DAC_PROVIDER (defined at /home/fwteam/esp-matter/connectedhomeip/connectedhomeip/config/esp32/components/chip/Kconfig:831, /home/fwteam/esp-matter/components/esp_matter/Kconfig:48) will have no effect, as defaults do not affect choice symbols
-warning: the choice symbol SEC_CERT_DAC_PROVIDER (defined at /home/fwteam/esp-matter/connectedhomeip/connectedhomeip/config/esp32/components/chip/Kconfig:831, /home/fwteam/esp-matter/components/esp_matter/Kconfig:48) is defined with a prompt outside the choice
-ESP Insights Project commit: ca1759c0
